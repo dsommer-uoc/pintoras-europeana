@@ -52,4 +52,4 @@ Si usas los datos, menciona también a Europeana y a Wikidata como origen.
 
 ## Uso de IA
 
-La web se programó con ayuda de Claude Code. Claude también se usó como apoyo para los bocetos y los borradores de los textos. El concepto y las decisiones son de la autora.
+La web se programó con ayuda de Claude Code. El concepto, los bocetos y las decisiones son de la autora.
