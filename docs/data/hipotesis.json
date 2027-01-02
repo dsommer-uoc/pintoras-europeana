@@ -1,0 +1,528 @@
+{
+  "meta": {
+    "fuente": "Europeana, Wikidata, lobid-gnd y revisión manual",
+    "version": "2026-12-27"
+  },
+  "h1": {
+    "por_siglo": [
+      {
+        "siglo": 15,
+        "pintoras": 0,
+        "pintores": 77,
+        "desconocidos": 29,
+        "pct_personas": 0.0,
+        "obras_con_autora": 0,
+        "obras_con_autora_o_solo_hombres": 136,
+        "pct_obras": 0.0,
+        "pintoras_ids": []
+      },
+      {
+        "siglo": 16,
+        "pintoras": 2,
+        "pintores": 293,
+        "desconocidos": 49,
+        "pct_personas": 0.68,
+        "obras_con_autora": 3,
+        "obras_con_autora_o_solo_hombres": 1004,
+        "pct_obras": 0.3,
+        "pintoras_ids": [
+          "A01560",
+          "A01009"
+        ]
+      },
+      {
+        "siglo": 17,
+        "pintoras": 7,
+        "pintores": 855,
+        "desconocidos": 56,
+        "pct_personas": 0.81,
+        "obras_con_autora": 11,
+        "obras_con_autora_o_solo_hombres": 2776,
+        "pct_obras": 0.4,
+        "pintoras_ids": [
+          "A00884",
+          "A00542",
+          "A00556",
+          "A01210",
+          "A01769",
+          "A01390",
+          "AR001"
+        ]
+      },
+      {
+        "siglo": 18,
+        "pintoras": 7,
+        "pintores": 313,
+        "desconocidos": 20,
+        "pct_personas": 2.19,
+        "obras_con_autora": 9,
+        "obras_con_autora_o_solo_hombres": 835,
+        "pct_obras": 1.08,
+        "pintoras_ids": [
+          "A00385",
+          "A02002",
+          "A01770",
+          "A02190",
+          "A01838",
+          "A00624",
+          "A01078"
+        ]
+      },
+      {
+        "siglo": 19,
+        "pintoras": 10,
+        "pintores": 345,
+        "desconocidos": 57,
+        "pct_personas": 2.82,
+        "obras_con_autora": 27,
+        "obras_con_autora_o_solo_hombres": 2589,
+        "pct_obras": 1.04,
+        "pintoras_ids": [
+          "A01597",
+          "A01909",
+          "A01585",
+          "A01998",
+          "A02098",
+          "A00068",
+          "A02024",
+          "A00210",
+          "A01191",
+          "A02052"
+        ]
+      }
+    ],
+    "por_decada": [
+      {
+        "decada": 1400,
+        "pintoras": 0,
+        "pintores": 2,
+        "desconocidos": 1,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1410,
+        "pintoras": 0,
+        "pintores": 4,
+        "desconocidos": 2,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1420,
+        "pintoras": 0,
+        "pintores": 3,
+        "desconocidos": 1,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1430,
+        "pintoras": 0,
+        "pintores": 6,
+        "desconocidos": 2,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1440,
+        "pintoras": 0,
+        "pintores": 7,
+        "desconocidos": 1,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1450,
+        "pintoras": 0,
+        "pintores": 8,
+        "desconocidos": 2,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1460,
+        "pintoras": 0,
+        "pintores": 13,
+        "desconocidos": 1,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1470,
+        "pintoras": 0,
+        "pintores": 13,
+        "desconocidos": 6,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1480,
+        "pintoras": 0,
+        "pintores": 17,
+        "desconocidos": 6,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1490,
+        "pintoras": 0,
+        "pintores": 19,
+        "desconocidos": 7,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1500,
+        "pintoras": 0,
+        "pintores": 43,
+        "desconocidos": 16,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1510,
+        "pintoras": 0,
+        "pintores": 52,
+        "desconocidos": 5,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1520,
+        "pintoras": 0,
+        "pintores": 52,
+        "desconocidos": 12,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1530,
+        "pintoras": 0,
+        "pintores": 47,
+        "desconocidos": 5,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1540,
+        "pintoras": 1,
+        "pintores": 31,
+        "desconocidos": 2,
+        "pintoras_ids": [
+          "A01560"
+        ]
+      },
+      {
+        "decada": 1550,
+        "pintoras": 1,
+        "pintores": 40,
+        "desconocidos": 4,
+        "pintoras_ids": [
+          "A01009"
+        ]
+      },
+      {
+        "decada": 1560,
+        "pintoras": 0,
+        "pintores": 38,
+        "desconocidos": 2,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1570,
+        "pintoras": 0,
+        "pintores": 37,
+        "desconocidos": 2,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1580,
+        "pintoras": 0,
+        "pintores": 41,
+        "desconocidos": 2,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1590,
+        "pintoras": 1,
+        "pintores": 52,
+        "desconocidos": 3,
+        "pintoras_ids": [
+          "A01009"
+        ]
+      },
+      {
+        "decada": 1600,
+        "pintoras": 0,
+        "pintores": 73,
+        "desconocidos": 4,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1610,
+        "pintoras": 0,
+        "pintores": 85,
+        "desconocidos": 2,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1620,
+        "pintoras": 1,
+        "pintores": 121,
+        "desconocidos": 3,
+        "pintoras_ids": [
+          "A00884"
+        ]
+      },
+      {
+        "decada": 1630,
+        "pintoras": 0,
+        "pintores": 157,
+        "desconocidos": 8,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1640,
+        "pintoras": 1,
+        "pintores": 158,
+        "desconocidos": 6,
+        "pintoras_ids": [
+          "A00542"
+        ]
+      },
+      {
+        "decada": 1650,
+        "pintoras": 1,
+        "pintores": 230,
+        "desconocidos": 13,
+        "pintoras_ids": [
+          "A00556"
+        ]
+      },
+      {
+        "decada": 1660,
+        "pintoras": 2,
+        "pintores": 176,
+        "desconocidos": 9,
+        "pintoras_ids": [
+          "A01210",
+          "A01769"
+        ]
+      },
+      {
+        "decada": 1670,
+        "pintoras": 1,
+        "pintores": 107,
+        "desconocidos": 9,
+        "pintoras_ids": [
+          "A01390"
+        ]
+      },
+      {
+        "decada": 1680,
+        "pintoras": 1,
+        "pintores": 62,
+        "desconocidos": 5,
+        "pintoras_ids": [
+          "AR001"
+        ]
+      },
+      {
+        "decada": 1690,
+        "pintoras": 0,
+        "pintores": 40,
+        "desconocidos": 2,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1700,
+        "pintoras": 1,
+        "pintores": 37,
+        "desconocidos": 2,
+        "pintoras_ids": [
+          "A00385"
+        ]
+      },
+      {
+        "decada": 1710,
+        "pintoras": 2,
+        "pintores": 41,
+        "desconocidos": 4,
+        "pintoras_ids": [
+          "A00385",
+          "A02002"
+        ]
+      },
+      {
+        "decada": 1720,
+        "pintoras": 0,
+        "pintores": 42,
+        "desconocidos": 2,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1730,
+        "pintoras": 0,
+        "pintores": 38,
+        "desconocidos": 1,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1740,
+        "pintoras": 1,
+        "pintores": 34,
+        "desconocidos": 2,
+        "pintoras_ids": [
+          "A01770"
+        ]
+      },
+      {
+        "decada": 1750,
+        "pintoras": 1,
+        "pintores": 46,
+        "desconocidos": 2,
+        "pintoras_ids": [
+          "A02190"
+        ]
+      },
+      {
+        "decada": 1760,
+        "pintoras": 1,
+        "pintores": 37,
+        "desconocidos": 1,
+        "pintoras_ids": [
+          "A01838"
+        ]
+      },
+      {
+        "decada": 1770,
+        "pintoras": 2,
+        "pintores": 45,
+        "desconocidos": 3,
+        "pintoras_ids": [
+          "A00624",
+          "A01078"
+        ]
+      },
+      {
+        "decada": 1780,
+        "pintoras": 0,
+        "pintores": 28,
+        "desconocidos": 0,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1790,
+        "pintoras": 0,
+        "pintores": 32,
+        "desconocidos": 3,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1800,
+        "pintoras": 1,
+        "pintores": 45,
+        "desconocidos": 3,
+        "pintoras_ids": [
+          "A01597"
+        ]
+      },
+      {
+        "decada": 1810,
+        "pintoras": 0,
+        "pintores": 48,
+        "desconocidos": 4,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1820,
+        "pintoras": 1,
+        "pintores": 72,
+        "desconocidos": 3,
+        "pintoras_ids": [
+          "A01909"
+        ]
+      },
+      {
+        "decada": 1830,
+        "pintoras": 0,
+        "pintores": 66,
+        "desconocidos": 11,
+        "pintoras_ids": []
+      },
+      {
+        "decada": 1840,
+        "pintoras": 2,
+        "pintores": 50,
+        "desconocidos": 8,
+        "pintoras_ids": [
+          "A01585",
+          "A01998"
+        ]
+      },
+      {
+        "decada": 1850,
+        "pintoras": 1,
+        "pintores": 68,
+        "desconocidos": 12,
+        "pintoras_ids": [
+          "A02098"
+        ]
+      },
+      {
+        "decada": 1860,
+        "pintoras": 2,
+        "pintores": 64,
+        "desconocidos": 12,
+        "pintoras_ids": [
+          "A00068",
+          "A02024"
+        ]
+      },
+      {
+        "decada": 1870,
+        "pintoras": 3,
+        "pintores": 44,
+        "desconocidos": 7,
+        "pintoras_ids": [
+          "A00210",
+          "A01191",
+          "A02052"
+        ]
+      }
+    ]
+  },
+  "h2": {
+    "wikidata": [
+      {
+        "grupo": "pintoras",
+        "denominador": "autores con QID",
+        "si": 18,
+        "total": 25,
+        "pct": 72.0
+      },
+      {
+        "grupo": "pintores",
+        "denominador": "autores con QID",
+        "si": 516,
+        "total": 1721,
+        "pct": 30.0
+      },
+      {
+        "grupo": "pintoras",
+        "denominador": "con familia registrada",
+        "si": 18,
+        "total": 20,
+        "pct": 90.0
+      },
+      {
+        "grupo": "pintores",
+        "denominador": "con familia registrada",
+        "si": 516,
+        "total": 815,
+        "pct": 63.3
+      }
+    ],
+    "revision_manual": {
+      "si": 22,
+      "total": 26,
+      "pct": 84.6
+    },
+    "varias_relaciones": 16,
+    "relaciones_pintoras": {
+      "padre": 15,
+      "hermano": 11,
+      "hermana": 8,
+      "conyuge": 7,
+      "otro_ascendiente": 4,
+      "madre": 1
+    }
+  }
+}

@@ -1,0 +1,31 @@
+// Títulos de los cuadros en pantalla, en español.
+// Uno por pintora: el del cuadro que muestra su ficha en la escena 6. El de van Hemessen va también en la cartela
+// de la portada. Solo cambia lo que se lee: pintoras.json conserva el título original de cada obra.
+const TITULOS_EN_PANTALLA = {
+  "Catarina van Hemessen": "Retrato de una mujer, probablemente un autorretrato",
+  "Sofonisba Anguissola": "Autorretrato",
+  "Judith Leyster": "La serenata",
+  "Margherita Caffi": "Flores",
+  "Michaelina Wautier": "San Joaquín leyendo",
+  "Gesina ter Borch": "Retrato en memoria de Moses ter Borch",
+  "Maria van Oosterwijck": "Vanitas",
+  "Elisabetta Marchioni": "Cesta de flores con jilguero",
+  "Francesca Vicenzina": "Naturaleza muerta con flores y frutas",
+  "Rachel Ruysch": "Naturaleza muerta con flores sobre una mesa de mármol",
+  "Rosalba Carriera": "El príncipe Federico Augusto II",
+  "Marianne Loir": "Retrato de la marquesa du Châtelet",
+  "Elisabeth Geertruida Wassenbergh": "La visita del médico",
+  "Cornelia van der Mijn": "Naturaleza muerta con flores",
+  "Anna Rosina de Gasc": "El duque Fernando de Brunswick-Wolfenbüttel",
+  "Élisabeth Louise Vigée Le Brun": "María Antonieta, reina de Francia",
+  "Wilhelmina van Idsinga": "Jacobus Scheltema, historiador",
+  "Maria Margaretha van Os": "Naturaleza muerta con limón y copa tallada",
+  "Elisabeth Iosetta Burgklij Glimmer-Hoopstad": "Naturaleza muerta",
+  "Henriëtte Ronner-Knip": "Gata con sus crías",
+  "Henriëtta Christina Temminck": "La vendedora de fruta",
+  "Sarah Louisa Kilpack": "Niña y perro en las rocas de Gouffre, Guernsey",
+  "Gerardina Jacoba van de Sande Bakhuyzen": "Naturaleza muerta con flores y frutas",
+  "Emily Crawford": "Las cuatro estaciones, el otoño",
+  "Kate Bisschop-Swift": "La viuda del pintor",
+  "Thérèse Schwartze": "El doctor J. L. Dusseau",
+};

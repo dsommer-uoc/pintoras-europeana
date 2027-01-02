@@ -1,0 +1,1222 @@
+{
+  "meta": {
+    "fuente": "Europeana, Wikidata, lobid-gnd y revisión manual",
+    "version": "2026-12-27"
+  },
+  "pintoras": [
+    {
+      "id": "A01560",
+      "nombre": "Catarina van Hemessen",
+      "nombre_corto": "Catarina van Hemessen",
+      "fecha_texto": "1548",
+      "anio_posicion": 1548,
+      "siglo": 16,
+      "nacimiento": 1528,
+      "muerte": 1580,
+      "lugar_nacimiento": "Amberes",
+      "pais_nacimiento": "Belgium",
+      "id_wikidata": "Q269445",
+      "wikipedias": 29,
+      "wikipedias_texto": "Tiene artículo en 29 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "padre"
+      ],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/90402/SK_A_4256",
+          "titulo": "Portret van een vrouw, waarschijnlijk een zelfportret",
+          "anio": 1548,
+          "amplitud": 0,
+          "fecha_texto": "1548",
+          "museo": "Rijksmuseum",
+          "pais_museo": "Netherlands",
+          "licencia": "open",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/90402/SK_A_4256"
+        }
+      ]
+    },
+    {
+      "id": "A01009",
+      "nombre": "Sofonisba Anguissola",
+      "nombre_corto": "Sofonisba Anguissola",
+      "fecha_texto": "1554",
+      "anio_posicion": 1554,
+      "siglo": 16,
+      "nacimiento": 1532,
+      "muerte": 1625,
+      "lugar_nacimiento": "Cremona",
+      "pais_nacimiento": "Italy",
+      "id_wikidata": "Q236038",
+      "wikipedias": 60,
+      "wikipedias_texto": "Tiene artículo en 60 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "hermano",
+        "hermana"
+      ],
+      "n_obras": 2,
+      "obras": [
+        {
+          "id": "/15502/GG_285",
+          "titulo": "Selbstbildnis",
+          "anio": 1554,
+          "amplitud": 0,
+          "fecha_texto": "1554",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_285"
+        },
+        {
+          "id": "/15502/GG_3351",
+          "titulo": "Isabel von Valois (1545-1568)",
+          "anio": 1599,
+          "amplitud": 0,
+          "fecha_texto": "1599",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_3351"
+        }
+      ]
+    },
+    {
+      "id": "A00884",
+      "nombre": "Judith Leyster",
+      "nombre_corto": "Judith Leyster",
+      "fecha_texto": "1629",
+      "anio_posicion": 1629,
+      "siglo": 17,
+      "nacimiento": 1609,
+      "muerte": 1660,
+      "lugar_nacimiento": "Haarlem",
+      "pais_nacimiento": "Netherlands",
+      "id_wikidata": "Q232423",
+      "wikipedias": 43,
+      "wikipedias_texto": "Tiene artículo en 43 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "conyuge"
+      ],
+      "n_obras": 2,
+      "obras": [
+        {
+          "id": "/90402/SK_A_2326",
+          "titulo": "De serenade",
+          "anio": 1629,
+          "amplitud": 0,
+          "fecha_texto": "1629",
+          "museo": "Rijksmuseum",
+          "pais_museo": "Netherlands",
+          "licencia": "open",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/90402/SK_A_2326"
+        },
+        {
+          "id": "/90402/SK_A_1685",
+          "titulo": "De vrolijke drinker",
+          "anio": 1629,
+          "amplitud": 0,
+          "fecha_texto": "1629",
+          "museo": "Rijksmuseum",
+          "pais_museo": "Netherlands",
+          "licencia": "open",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/90402/SK_A_1685"
+        }
+      ]
+    },
+    {
+      "id": "A00542",
+      "nombre": "Margherita Caffi",
+      "nombre_corto": "Margherita Caffi",
+      "fecha_texto": "s. XVII",
+      "anio_posicion": 1649,
+      "siglo": 17,
+      "nacimiento": 1648,
+      "muerte": 1710,
+      "lugar_nacimiento": "Cremona",
+      "pais_nacimiento": "Italy",
+      "id_wikidata": "Q1074555",
+      "wikipedias": 7,
+      "wikipedias_texto": "Tiene artículo en 7 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "padre",
+        "hermano",
+        "hermana",
+        "conyuge"
+      ],
+      "n_obras": 2,
+      "obras": [
+        {
+          "id": "/15502/GG_2875",
+          "titulo": "Flower piece",
+          "anio": 1649,
+          "amplitud": 99,
+          "fecha_texto": "s. XVII",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_2875"
+        },
+        {
+          "id": "/15502/GG_1836",
+          "titulo": "Blumenstück",
+          "anio": 1675,
+          "amplitud": 50,
+          "fecha_texto": "s. XVII",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_1836"
+        }
+      ]
+    },
+    {
+      "id": "A00556",
+      "nombre": "Michaelina Wautier",
+      "nombre_corto": "Michaelina Wautier",
+      "fecha_texto": "1652",
+      "anio_posicion": 1652,
+      "siglo": 17,
+      "nacimiento": 1604,
+      "muerte": 1689,
+      "lugar_nacimiento": "Mons",
+      "pais_nacimiento": "Belgium",
+      "id_wikidata": "Q1930132",
+      "wikipedias": 16,
+      "wikipedias_texto": "Tiene artículo en 16 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "hermano"
+      ],
+      "n_obras": 3,
+      "obras": [
+        {
+          "id": "/15502/GG_375",
+          "titulo": "Hl. Joachim lesend",
+          "anio": 1652,
+          "amplitud": 2,
+          "fecha_texto": "1652",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_375"
+        },
+        {
+          "id": "/15502/GG_376",
+          "titulo": "Hl. Joseph",
+          "anio": 1652,
+          "amplitud": 2,
+          "fecha_texto": "1652",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_376"
+        },
+        {
+          "id": "/15502/GG_3548",
+          "titulo": "Bacchanal",
+          "anio": 1654,
+          "amplitud": 9,
+          "fecha_texto": "1654",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_3548"
+        }
+      ]
+    },
+    {
+      "id": "A01210",
+      "nombre": "Gesina ter Borch",
+      "nombre_corto": "Gesina ter Borch",
+      "fecha_texto": "1668",
+      "anio_posicion": 1668,
+      "siglo": 17,
+      "nacimiento": 1633,
+      "muerte": 1690,
+      "lugar_nacimiento": "Zwolle",
+      "pais_nacimiento": "Netherlands",
+      "id_wikidata": "Q1519218",
+      "wikipedias": 16,
+      "wikipedias_texto": "Tiene artículo en 16 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "padre",
+        "hermano"
+      ],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/90402/SK_A_4908",
+          "titulo": "Memorieportret van Moses ter Borch",
+          "anio": 1668,
+          "amplitud": 2,
+          "fecha_texto": "1668",
+          "museo": "Rijksmuseum",
+          "pais_museo": "Netherlands",
+          "licencia": "open",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/90402/SK_A_4908"
+        }
+      ]
+    },
+    {
+      "id": "A01769",
+      "nombre": "Maria van Oosterwijck",
+      "nombre_corto": "Maria van Oosterwijck",
+      "fecha_texto": "1668",
+      "anio_posicion": 1668,
+      "siglo": 17,
+      "nacimiento": 1630,
+      "muerte": 1693,
+      "lugar_nacimiento": "Nootdorp",
+      "pais_nacimiento": "Netherlands",
+      "id_wikidata": "Q292250",
+      "wikipedias": 22,
+      "wikipedias_texto": "Tiene artículo en 22 Wikipedias",
+      "familia_artista": "no_consta",
+      "familia_artista_wikidata": "sin_dato",
+      "relaciones": [],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/15502/GG_5714",
+          "titulo": "Vanitas Still Life",
+          "anio": 1668,
+          "amplitud": 0,
+          "fecha_texto": "1668",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_5714"
+        }
+      ]
+    },
+    {
+      "id": "A01390",
+      "nombre": "Elisabetta Marchioni",
+      "nombre_corto": "Elisabetta Marchioni",
+      "fecha_texto": "s. XVII",
+      "anio_posicion": 1675,
+      "siglo": 17,
+      "nacimiento": null,
+      "muerte": null,
+      "lugar_nacimiento": null,
+      "pais_nacimiento": null,
+      "id_wikidata": null,
+      "wikipedias": null,
+      "wikipedias_texto": "Tiene artículo en Wikipedia",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "sin_dato",
+      "relaciones": [
+        "conyuge"
+      ],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/15502/GG_7386",
+          "titulo": "Flower basket with staircase",
+          "anio": 1675,
+          "amplitud": 50,
+          "fecha_texto": "s. XVII",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_7386"
+        }
+      ]
+    },
+    {
+      "id": "AR001",
+      "nombre": "Francesca Vicenzina",
+      "nombre_corto": "Francesca Vicenzina",
+      "fecha_texto": "hacia 1685",
+      "anio_posicion": 1685,
+      "siglo": 17,
+      "nacimiento": 1657,
+      "muerte": 1700,
+      "lugar_nacimiento": "Milán",
+      "pais_nacimiento": "Italy",
+      "id_wikidata": "Q107713804",
+      "wikipedias": 0,
+      "wikipedias_texto": "Sin artículo en Wikipedia",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "padre",
+        "hermana"
+      ],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/15502/GG_2870",
+          "titulo": "Stillleben mit Blumen und Früchten",
+          "anio": 1685,
+          "amplitud": 30,
+          "fecha_texto": "hacia 1685",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_2870"
+        }
+      ]
+    },
+    {
+      "id": "A00385",
+      "nombre": "Rachel Ruysch",
+      "nombre_corto": "Rachel Ruysch",
+      "fecha_texto": "1706",
+      "anio_posicion": 1706,
+      "siglo": 18,
+      "nacimiento": 1664,
+      "muerte": 1750,
+      "lugar_nacimiento": "La Haya",
+      "pais_nacimiento": "Netherlands",
+      "id_wikidata": "Q234385",
+      "wikipedias": 36,
+      "wikipedias_texto": "Tiene artículo en 36 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "hermana",
+        "conyuge"
+      ],
+      "n_obras": 2,
+      "obras": [
+        {
+          "id": "/15502/GG_572",
+          "titulo": "Blumenstrauß",
+          "anio": 1706,
+          "amplitud": 0,
+          "fecha_texto": "1706",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_572"
+        },
+        {
+          "id": "/90402/SK_A_2338",
+          "titulo": "Stilleven met bloemen op een marmeren tafelblad",
+          "anio": 1716,
+          "amplitud": 0,
+          "fecha_texto": "1716",
+          "museo": "Rijksmuseum",
+          "pais_museo": "Netherlands",
+          "licencia": "open",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/90402/SK_A_2338"
+        }
+      ]
+    },
+    {
+      "id": "A02002",
+      "nombre": "Rosalba Carriera",
+      "nombre_corto": "Rosalba Carriera",
+      "fecha_texto": "1714",
+      "anio_posicion": 1714,
+      "siglo": 18,
+      "nacimiento": 1675,
+      "muerte": 1757,
+      "lugar_nacimiento": "Venecia",
+      "pais_nacimiento": "Italy",
+      "id_wikidata": "Q237726",
+      "wikipedias": 37,
+      "wikipedias_texto": "Tiene artículo en 37 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "no_consta",
+      "relaciones": [
+        "hermana",
+        "otro_ascendiente"
+      ],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/15502/GG_1655",
+          "titulo": "Prince Friedrich August II (1696-1763)",
+          "anio": 1714,
+          "amplitud": 0,
+          "fecha_texto": "1714",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_1655"
+        }
+      ]
+    },
+    {
+      "id": "A01770",
+      "nombre": "Marianne Loir",
+      "nombre_corto": "Marianne Loir",
+      "fecha_texto": "1748",
+      "anio_posicion": 1748,
+      "siglo": 18,
+      "nacimiento": 1705,
+      "muerte": 1769,
+      "lugar_nacimiento": "París",
+      "pais_nacimiento": "France",
+      "id_wikidata": "Q75563",
+      "wikipedias": 11,
+      "wikipedias_texto": "Tiene artículo en 11 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "padre",
+        "hermano",
+        "otro_ascendiente"
+      ],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/15502/GG_2738",
+          "titulo": "Louise Margarethe (1730-1820) Princess Arenberg, three-quarter portrait",
+          "anio": 1748,
+          "amplitud": 4,
+          "fecha_texto": "1748",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_2738"
+        }
+      ]
+    },
+    {
+      "id": "A02190",
+      "nombre": "Elisabeth Geertruida Wassenbergh",
+      "nombre_corto": "E. G. Wassenbergh",
+      "fecha_texto": "1755",
+      "anio_posicion": 1755,
+      "siglo": 18,
+      "nacimiento": 1729,
+      "muerte": 1781,
+      "lugar_nacimiento": "Groninga",
+      "pais_nacimiento": "Netherlands",
+      "id_wikidata": "Q2040407",
+      "wikipedias": 9,
+      "wikipedias_texto": "Tiene artículo en 9 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "padre",
+        "hermano",
+        "hermana"
+      ],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/90402/SK_A_3740",
+          "titulo": "Het doktersbezoek",
+          "anio": 1755,
+          "amplitud": 10,
+          "fecha_texto": "1755",
+          "museo": "Rijksmuseum",
+          "pais_museo": "Netherlands",
+          "licencia": "open",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/90402/SK_A_3740"
+        }
+      ]
+    },
+    {
+      "id": "A01838",
+      "nombre": "Cornelia van der Mijn",
+      "nombre_corto": "Cornelia van der Mijn",
+      "fecha_texto": "1762",
+      "anio_posicion": 1762,
+      "siglo": 18,
+      "nacimiento": 1709,
+      "muerte": 1782,
+      "lugar_nacimiento": "Ámsterdam",
+      "pais_nacimiento": "Netherlands",
+      "id_wikidata": "Q5171188",
+      "wikipedias": 9,
+      "wikipedias_texto": "Tiene artículo en 9 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "padre",
+        "hermano",
+        "otro_ascendiente"
+      ],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/90402/SK_A_3907",
+          "titulo": "Stilleven met bloemen",
+          "anio": 1762,
+          "amplitud": 0,
+          "fecha_texto": "1762",
+          "museo": "Rijksmuseum",
+          "pais_museo": "Netherlands",
+          "licencia": "open",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/90402/SK_A_3907"
+        }
+      ]
+    },
+    {
+      "id": "A00624",
+      "nombre": "Anna Rosina de Gasc",
+      "nombre_corto": "Anna Rosina de Gasc",
+      "fecha_texto": "1773",
+      "anio_posicion": 1773,
+      "siglo": 18,
+      "nacimiento": 1713,
+      "muerte": 1783,
+      "lugar_nacimiento": "Berlín",
+      "pais_nacimiento": "Germany",
+      "id_wikidata": "Q299146",
+      "wikipedias": 14,
+      "wikipedias_texto": "Tiene artículo en 14 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "padre",
+        "hermano",
+        "hermana",
+        "conyuge"
+      ],
+      "n_obras": 2,
+      "obras": [
+        {
+          "id": "/15502/GG_2761",
+          "titulo": "Herzog Ferdinand (1721-1792) von Braunschweig - Wolfenbüttel, Kniestück",
+          "anio": 1773,
+          "amplitud": 0,
+          "fecha_texto": "1773",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_2761"
+        },
+        {
+          "id": "/15502/GG_2762",
+          "titulo": "Therese Natalie (1728-1778) von Braunschweig - Wolfenbüttel als Äbtissin von Gandersheim, Kniestück",
+          "anio": 1773,
+          "amplitud": 0,
+          "fecha_texto": "1773",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_2762"
+        }
+      ]
+    },
+    {
+      "id": "A01078",
+      "nombre": "Élisabeth Louise Vigée Le Brun",
+      "nombre_corto": "É. L. Vigée Le Brun",
+      "fecha_texto": "1778",
+      "anio_posicion": 1778,
+      "siglo": 18,
+      "nacimiento": 1755,
+      "muerte": 1842,
+      "lugar_nacimiento": "París",
+      "pais_nacimiento": "France",
+      "id_wikidata": "Q213163",
+      "wikipedias": 63,
+      "wikipedias_texto": "Tiene artículo en 63 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "padre",
+        "conyuge"
+      ],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/15502/GG_2772",
+          "titulo": "Erzherzogin Marie Antoinette (1755-1793), Königin von Frankreich",
+          "anio": 1778,
+          "amplitud": 0,
+          "fecha_texto": "1778",
+          "museo": "Kunsthistorisches Museum de Viena",
+          "pais_museo": "Austria",
+          "licencia": "restricted",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/15502/GG_2772"
+        }
+      ]
+    },
+    {
+      "id": "A01597",
+      "nombre": "Wilhelmina van Idsinga",
+      "nombre_corto": "Wilhelmina van Idsinga",
+      "fecha_texto": "hacia 1808",
+      "anio_posicion": 1808,
+      "siglo": 19,
+      "nacimiento": 1788,
+      "muerte": 1819,
+      "lugar_nacimiento": "Leeuwarden",
+      "pais_nacimiento": "Netherlands",
+      "id_wikidata": "Q18093157",
+      "wikipedias": 8,
+      "wikipedias_texto": "Tiene artículo en 8 Wikipedias",
+      "familia_artista": "no_consta",
+      "familia_artista_wikidata": "sin_dato",
+      "relaciones": [],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/90402/SK_C_1556",
+          "titulo": "Jacobus Scheltema (1767-1835). Geschiedschrijver",
+          "anio": 1808,
+          "amplitud": 21,
+          "fecha_texto": "hacia 1808",
+          "museo": "Rijksmuseum",
+          "pais_museo": "Netherlands",
+          "licencia": "open",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/90402/SK_C_1556"
+        }
+      ]
+    },
+    {
+      "id": "A01909",
+      "nombre": "Maria Margaretha van Os",
+      "nombre_corto": "Maria Margaretha van Os",
+      "fecha_texto": "1824",
+      "anio_posicion": 1824,
+      "siglo": 19,
+      "nacimiento": 1780,
+      "muerte": 1862,
+      "lugar_nacimiento": "La Haya",
+      "pais_nacimiento": "Netherlands",
+      "id_wikidata": "Q2670892",
+      "wikipedias": 10,
+      "wikipedias_texto": "Tiene artículo en 10 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "padre",
+        "madre",
+        "hermano"
+      ],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/90402/SK_A_1107",
+          "titulo": "Stilleven met citroen en geslepen glas",
+          "anio": 1824,
+          "amplitud": 3,
+          "fecha_texto": "1824",
+          "museo": "Rijksmuseum",
+          "pais_museo": "Netherlands",
+          "licencia": "open",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/90402/SK_A_1107"
+        }
+      ]
+    },
+    {
+      "id": "A01585",
+      "nombre": "Elisabeth Iosetta Burgklij Glimmer-Hoopstad",
+      "nombre_corto": "E. I. Glimmer-Hoopstad",
+      "fecha_texto": "1842",
+      "anio_posicion": 1842,
+      "siglo": 19,
+      "nacimiento": 1787,
+      "muerte": 1847,
+      "lugar_nacimiento": "Río Demerara",
+      "pais_nacimiento": "Guyana",
+      "id_wikidata": "Q18603409",
+      "wikipedias": 0,
+      "wikipedias_texto": "Sin artículo en Wikipedia",
+      "familia_artista": "sin_dato",
+      "familia_artista_wikidata": "sin_dato",
+      "relaciones": [],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/90402/SK_C_115",
+          "titulo": "Stilleven",
+          "anio": 1842,
+          "amplitud": 0,
+          "fecha_texto": "1842",
+          "museo": "Rijksmuseum",
+          "pais_museo": "Netherlands",
+          "licencia": "open",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/90402/SK_C_115"
+        }
+      ]
+    },
+    {
+      "id": "A01998",
+      "nombre": "Henriëtte Ronner-Knip",
+      "nombre_corto": "Henriëtte Ronner-Knip",
+      "fecha_texto": "1844",
+      "anio_posicion": 1844,
+      "siglo": 19,
+      "nacimiento": 1821,
+      "muerte": 1909,
+      "lugar_nacimiento": "Ámsterdam",
+      "pais_nacimiento": "Netherlands",
+      "id_wikidata": "Q454470",
+      "wikipedias": 18,
+      "wikipedias_texto": "Tiene artículo en 18 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "padre",
+        "hermano"
+      ],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/90402/SK_C_163",
+          "titulo": "Poes met jongen",
+          "anio": 1844,
+          "amplitud": 0,
+          "fecha_texto": "1844",
+          "museo": "Rijksmuseum",
+          "pais_museo": "Netherlands",
+          "licencia": "open",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/90402/SK_C_163"
+        }
+      ]
+    },
+    {
+      "id": "A02098",
+      "nombre": "Henriëtta Christina Temminck",
+      "nombre_corto": "H. C. Temminck",
+      "fecha_texto": "hacia 1850",
+      "anio_posicion": 1850,
+      "siglo": 19,
+      "nacimiento": 1813,
+      "muerte": 1886,
+      "lugar_nacimiento": "La Haya",
+      "pais_nacimiento": "Netherlands",
+      "id_wikidata": "Q16069694",
+      "wikipedias": 2,
+      "wikipedias_texto": "Tiene artículo en 2 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "no_consta",
+      "relaciones": [
+        "padre",
+        "otro_ascendiente"
+      ],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/90402/SK_C_239",
+          "titulo": "De fruitverkoopster",
+          "anio": 1850,
+          "amplitud": 20,
+          "fecha_texto": "hacia 1850",
+          "museo": "Rijksmuseum",
+          "pais_museo": "Netherlands",
+          "licencia": "open",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/90402/SK_C_239"
+        }
+      ]
+    },
+    {
+      "id": "A00068",
+      "nombre": "Sarah Louisa Kilpack",
+      "nombre_corto": "Sarah Louisa Kilpack",
+      "fecha_texto": "1863",
+      "anio_posicion": 1863,
+      "siglo": 19,
+      "nacimiento": 1839,
+      "muerte": 1909,
+      "lugar_nacimiento": "Covent Garden",
+      "pais_nacimiento": "United Kingdom",
+      "id_wikidata": "Q21456515",
+      "wikipedias": 1,
+      "wikipedias_texto": "Tiene artículo en 1 Wikipedia",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "sin_dato",
+      "relaciones": [
+        "padre"
+      ],
+      "n_obras": 13,
+      "obras": [
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03017",
+          "titulo": "Castle Hill, Tenby",
+          "anio": 1839,
+          "amplitud": 0,
+          "fecha_texto": "1839",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": true,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03017"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_JHT_1989_00014_a",
+          "titulo": "Elizabeth Castle",
+          "anio": 1839,
+          "amplitud": 0,
+          "fecha_texto": "1839",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": true,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_JHT_1989_00014_a"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03015",
+          "titulo": "Girl and Dog on Rocks at Gouffre, Guernsey (untitled)",
+          "anio": 1839,
+          "amplitud": 0,
+          "fecha_texto": "1839",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": true,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03015"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_JHT_1995_00012",
+          "titulo": "Gorey Castle, Jersey",
+          "anio": 1839,
+          "amplitud": 0,
+          "fecha_texto": "1839",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": true,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_JHT_1995_00012"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_JHT_1989_00014_b",
+          "titulo": "Mont Orgueil Castle",
+          "anio": 1839,
+          "amplitud": 0,
+          "fecha_texto": "1839",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": true,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_JHT_1989_00014_b"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03016",
+          "titulo": "Quiet evening Saundersfort near Tenby",
+          "anio": 1839,
+          "amplitud": 0,
+          "fecha_texto": "1839",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": true,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03016"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03631",
+          "titulo": "Coastal Scene with Fisherman",
+          "anio": 1840,
+          "amplitud": 0,
+          "fecha_texto": "1840",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": true,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03631"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03628",
+          "titulo": "Coastal scene.",
+          "anio": 1840,
+          "amplitud": 0,
+          "fecha_texto": "1840",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": true,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03628"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03626",
+          "titulo": "Couple on a Bridge",
+          "anio": 1840,
+          "amplitud": 0,
+          "fecha_texto": "1840",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": true,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03626"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03632",
+          "titulo": "Dramatic Sailing Scene",
+          "anio": 1840,
+          "amplitud": 0,
+          "fecha_texto": "1840",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": true,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03632"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03627",
+          "titulo": "Woodland Scene",
+          "anio": 1840,
+          "amplitud": 0,
+          "fecha_texto": "1840",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": true,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03627"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03624",
+          "titulo": "Mont Orgueil",
+          "anio": 1863,
+          "amplitud": 0,
+          "fecha_texto": "1863",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03624"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03625",
+          "titulo": "Portelet Tower",
+          "anio": 1863,
+          "amplitud": 0,
+          "fecha_texto": "1863",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03625"
+        }
+      ]
+    },
+    {
+      "id": "A02024",
+      "nombre": "Gerardina Jacoba van de Sande Bakhuyzen",
+      "nombre_corto": "G. J. van de Sande Bakhuyzen",
+      "fecha_texto": "1869",
+      "anio_posicion": 1869,
+      "siglo": 19,
+      "nacimiento": 1826,
+      "muerte": 1895,
+      "lugar_nacimiento": "La Haya",
+      "pais_nacimiento": "Netherlands",
+      "id_wikidata": "Q15694193",
+      "wikipedias": 11,
+      "wikipedias_texto": "Tiene artículo en 11 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "padre",
+        "hermano"
+      ],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/90402/SK_A_1002",
+          "titulo": "Stilleven met bloemen en vruchten",
+          "anio": 1869,
+          "amplitud": 0,
+          "fecha_texto": "1869",
+          "museo": "Rijksmuseum",
+          "pais_museo": "Netherlands",
+          "licencia": "open",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/90402/SK_A_1002"
+        }
+      ]
+    },
+    {
+      "id": "A00210",
+      "nombre": "Emily Crawford",
+      "nombre_corto": "Emily Crawford",
+      "fecha_texto": "1870",
+      "anio_posicion": 1870,
+      "siglo": 19,
+      "nacimiento": null,
+      "muerte": null,
+      "lugar_nacimiento": null,
+      "pais_nacimiento": null,
+      "id_wikidata": "Q28659004",
+      "wikipedias": 0,
+      "wikipedias_texto": "Sin artículo en Wikipedia",
+      "familia_artista": "sin_dato",
+      "familia_artista_wikidata": "sin_dato",
+      "relaciones": [],
+      "n_obras": 6,
+      "obras": [
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03608_0363_c",
+          "titulo": "The Four Seasons (Autumn)",
+          "anio": 1870,
+          "amplitud": 0,
+          "fecha_texto": "1870",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03608_0363_c"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03608_0363_a",
+          "titulo": "The Four Seasons (Spring)",
+          "anio": 1870,
+          "amplitud": 0,
+          "fecha_texto": "1870",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03608_0363_a"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03608_0363_b",
+          "titulo": "The Four Seasons (Summer)",
+          "anio": 1870,
+          "amplitud": 0,
+          "fecha_texto": "1870",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03608_0363_b"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03608_0363_d",
+          "titulo": "The Four Seasons (Winter)",
+          "anio": 1870,
+          "amplitud": 0,
+          "fecha_texto": "1870",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03608_0363_d"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03608_0364",
+          "titulo": "The Invalid's Breakfast",
+          "anio": 1870,
+          "amplitud": 0,
+          "fecha_texto": "1870",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03608_0364"
+        },
+        {
+          "id": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03608_0362",
+          "titulo": "The Secret",
+          "anio": 1870,
+          "amplitud": 0,
+          "fecha_texto": "1870",
+          "museo": "Jersey Heritage",
+          "pais_museo": "United Kingdom",
+          "licencia": "permission",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03608_0362"
+        }
+      ]
+    },
+    {
+      "id": "A01191",
+      "nombre": "Kate Bisschop-Swift",
+      "nombre_corto": "Kate Bisschop-Swift",
+      "fecha_texto": "1870",
+      "anio_posicion": 1870,
+      "siglo": 19,
+      "nacimiento": 1834,
+      "muerte": 1928,
+      "lugar_nacimiento": "Londres",
+      "pais_nacimiento": "United Kingdom",
+      "id_wikidata": "Q15734137",
+      "wikipedias": 7,
+      "wikipedias_texto": "Tiene artículo en 7 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "conyuge"
+      ],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/90402/SK_A_1802",
+          "titulo": "De schildersweduwe",
+          "anio": 1870,
+          "amplitud": 0,
+          "fecha_texto": "1870",
+          "museo": "Rijksmuseum",
+          "pais_museo": "Netherlands",
+          "licencia": "open",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/90402/SK_A_1802"
+        }
+      ]
+    },
+    {
+      "id": "A02052",
+      "nombre": "Thérèse Schwartze",
+      "nombre_corto": "Thérèse Schwartze",
+      "fecha_texto": "1870",
+      "anio_posicion": 1870,
+      "siglo": 19,
+      "nacimiento": 1851,
+      "muerte": 1918,
+      "lugar_nacimiento": "Ámsterdam",
+      "pais_nacimiento": "Netherlands",
+      "id_wikidata": "Q457001",
+      "wikipedias": 19,
+      "wikipedias_texto": "Tiene artículo en 19 Wikipedias",
+      "familia_artista": "si",
+      "familia_artista_wikidata": "si",
+      "relaciones": [
+        "padre",
+        "hermana"
+      ],
+      "n_obras": 1,
+      "obras": [
+        {
+          "id": "/90402/SK_A_2788",
+          "titulo": "Dr J L Dusseau",
+          "anio": 1870,
+          "amplitud": 0,
+          "fecha_texto": "1870",
+          "museo": "Rijksmuseum",
+          "pais_museo": "Netherlands",
+          "licencia": "open",
+          "fecha_dudosa": false,
+          "enlace": "https://www.europeana.eu/item/90402/SK_A_2788"
+        }
+      ]
+    }
+  ]
+}

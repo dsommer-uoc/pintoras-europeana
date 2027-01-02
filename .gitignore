@@ -1,0 +1,12 @@
+# Clave de la API de Europeana y contacto para Wikidata: nunca se publican
+.env
+
+# Archivos temporales del sistema y de los editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*~
+~$*
+.vscode/

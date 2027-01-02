@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "fuente": "Europeana, Wikidata, lobid-gnd y revisión manual",
+    "version": "2026-12-27"
+  },
+  "embudo": [
+    {
+      "texto": "registros de arte",
+      "unidad": "registros",
+      "valor": 4540983
+    },
+    {
+      "texto": "en instituciones europeas",
+      "unidad": "registros",
+      "valor": 4244724
+    },
+    {
+      "texto": "pinturas",
+      "unidad": "obras",
+      "valor": 19675
+    },
+    {
+      "texto": "con fecha",
+      "unidad": "obras",
+      "valor": 15336
+    },
+    {
+      "texto": "entre 1400 y 1874",
+      "unidad": "obras",
+      "valor": 9834
+    },
+    {
+      "texto": "con autor identificable",
+      "unidad": "obras",
+      "valor": 7977
+    },
+    {
+      "texto": "autores firman esas obras",
+      "unidad": "personas",
+      "valor": 2002
+    },
+    {
+      "texto": "son mujeres",
+      "unidad": "personas",
+      "valor": 26
+    }
+  ],
+  "totales": {
+    "obras": 7977,
+    "autores": 2002,
+    "pintoras": 26,
+    "pintores": 1771,
+    "desconocidos": 205,
+    "maestros_anonimos": 56
+  }
+}

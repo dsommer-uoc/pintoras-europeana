@@ -1,0 +1,247 @@
+{
+  "meta": {
+    "descripcion": "Origen de cada imagen de la escena 6 (fuente, página y licencia) y su texto alternativo. El archivo pintoras.json no cambia.",
+    "version": "2026-12-27"
+  },
+  "imagenes": [
+    {
+      "archivo": "hemessen_SK_A_4256_recorte.jpg",
+      "obra": "/90402/SK_A_4256",
+      "pintora": "A01560",
+      "fuente": "Rijksmuseum",
+      "pagina": "http://hdl.handle.net/10934/RM0001.COLLECT.10171",
+      "licencia": "Public Domain Mark 1.0",
+      "alt": "Detalle de un retrato: el rostro de una mujer joven con cofia blanca y el torso con vestido negro, sobre un fondo verde oliva."
+    },
+    {
+      "archivo": "leyster_SK_A_2326.jpg",
+      "obra": "/90402/SK_A_2326",
+      "pintora": "A00884",
+      "fuente": "Rijksmuseum",
+      "pagina": "http://hdl.handle.net/10934/RM0001.collect.8894",
+      "licencia": "Public Domain Mark 1.0",
+      "alt": "Un joven con un gran sombrero de plumas negro canta mirando hacia arriba mientras toca el laúd, iluminado de lado sobre un fondo gris."
+    },
+    {
+      "archivo": "ter-borch_SK_A_4908.jpg",
+      "obra": "/90402/SK_A_4908",
+      "pintora": "A01210",
+      "fuente": "Rijksmuseum",
+      "pagina": "http://hdl.handle.net/10934/RM0001.COLLECT.309349",
+      "licencia": "Public Domain Mark 1.0",
+      "alt": "Retrato de cuerpo entero de un joven de pelo largo con casaca amarilla, de pie junto a una roca cubierta de vegetación, con un casco, armas y otros objetos a sus pies."
+    },
+    {
+      "archivo": "ruysch_SK_A_2338.jpg",
+      "obra": "/90402/SK_A_2338",
+      "pintora": "A00385",
+      "fuente": "Rijksmuseum",
+      "pagina": "http://hdl.handle.net/10934/RM0001.collect.7723",
+      "licencia": "Public Domain Mark 1.0",
+      "alt": "Ramo de flores en un jarrón de vidrio sobre una mesa de mármol, con rosas, amapolas, un iris y claveles sobre un fondo oscuro, y una rosa caída delante."
+    },
+    {
+      "archivo": "wassenbergh_SK_A_3740.jpg",
+      "obra": "/90402/SK_A_3740",
+      "pintora": "A02190",
+      "fuente": "Rijksmuseum",
+      "pagina": "http://hdl.handle.net/10934/RM0001.COLLECT.9839",
+      "licencia": "Public Domain Mark 1.0",
+      "alt": "Un médico de peluca blanca, de pie junto a la cama, mira a una joven con vestido rosa que le tiende la mano. En la pared, un cuadro."
+    },
+    {
+      "archivo": "van-der-mijn_SK_A_3907.jpg",
+      "obra": "/90402/SK_A_3907",
+      "pintora": "A01838",
+      "fuente": "Rijksmuseum",
+      "pagina": "http://hdl.handle.net/10934/RM0001.COLLECT.10043",
+      "licencia": "Public Domain Mark 1.0",
+      "alt": "Ramo de flores variadas sobre una repisa de piedra, con tulipanes, rosas, claveles y un iris azul, sobre un fondo oscuro. Un clavel rojo cuelga del borde."
+    },
+    {
+      "archivo": "van-idsinga_SK_C_1556.jpg",
+      "obra": "/90402/SK_C_1556",
+      "pintora": "A01597",
+      "fuente": "Rijksmuseum",
+      "pagina": "http://hdl.handle.net/10934/RM0001.COLLECT.11954",
+      "licencia": "Public Domain Mark 1.0",
+      "alt": "Retrato de medio cuerpo de un hombre de pelo castaño rizado, con casaca negra, pañuelo blanco al cuello y una condecoración en el pecho."
+    },
+    {
+      "archivo": "van-os_SK_A_1107.jpg",
+      "obra": "/90402/SK_A_1107",
+      "pintora": "A01909",
+      "fuente": "Rijksmuseum",
+      "pagina": "http://hdl.handle.net/10934/RM0001.COLLECT.4887",
+      "licencia": "Public Domain Mark 1.0",
+      "alt": "Una copa de vidrio tallado y un limón a medio pelar en un cuenco blanco, sobre una mesa con mantel rojo. Arriba, una mariposa y unas flores azules."
+    },
+    {
+      "archivo": "glimmer-hoopstad_SK_C_115.jpg",
+      "obra": "/90402/SK_C_115",
+      "pintora": "A01585",
+      "fuente": "Rijksmuseum",
+      "pagina": "http://hdl.handle.net/10934/RM0001.COLLECT.8776",
+      "licencia": "Public Domain Mark 1.0",
+      "alt": "Bodegón de caza: un faisán y otras aves muertas junto a una cesta de uvas, melocotones y granadas, sobre una mesa con una escopeta."
+    },
+    {
+      "archivo": "ronner-knip_SK_C_163.jpg",
+      "obra": "/90402/SK_C_163",
+      "pintora": "A01998",
+      "fuente": "Rijksmuseum",
+      "pagina": "http://hdl.handle.net/10934/RM0001.COLLECT.5303",
+      "licencia": "Public Domain Mark 1.0",
+      "alt": "Una gata naranja con sus gatitos, uno blanco y otros grises y negros, sobre un cojín rojo en el hueco de una puerta de madera rodeada de hiedra."
+    },
+    {
+      "archivo": "temminck_SK_C_239.jpg",
+      "obra": "/90402/SK_C_239",
+      "pintora": "A02098",
+      "fuente": "Rijksmuseum",
+      "pagina": "http://hdl.handle.net/10934/RM0001.COLLECT.5555",
+      "licencia": "Public Domain Mark 1.0",
+      "alt": "Una vendedora de fruta con cofia blanca y pañuelo rojo sostiene un racimo de uvas detrás de un mostrador, con cestas de fruta y un plato de latón."
+    },
+    {
+      "archivo": "van-de-sande-bakhuyzen_SK_A_1002.jpg",
+      "obra": "/90402/SK_A_1002",
+      "pintora": "A02024",
+      "fuente": "Rijksmuseum",
+      "pagina": "http://hdl.handle.net/10934/RM0001.COLLECT.7093",
+      "licencia": "Public Domain Mark 1.0",
+      "alt": "Bodegón con calabazas, racimos de uvas blancas, manzanas y flores rojas y rosadas sobre un muro de piedra, con hojas de parra encima y un paisaje al fondo."
+    },
+    {
+      "archivo": "bisschop-swift_SK_A_1802.jpg",
+      "obra": "/90402/SK_A_1802",
+      "pintora": "A01191",
+      "fuente": "Rijksmuseum",
+      "pagina": "http://hdl.handle.net/10934/RM0001.COLLECT.6055",
+      "licencia": "Public Domain Mark 1.0",
+      "alt": "Una viuda vestida de negro se cubre la cara con la mano junto a un caballete con una paleta colgada, mientras una niña la abraza."
+    },
+    {
+      "archivo": "schwartze_SK_A_2788.jpg",
+      "obra": "/90402/SK_A_2788",
+      "pintora": "A02052",
+      "fuente": "Rijksmuseum",
+      "pagina": "http://hdl.handle.net/10934/RM0001.COLLECT.5437",
+      "licencia": "Public Domain Mark 1.0",
+      "alt": "Retrato de medio cuerpo de un hombre de pelo castaño con traje negro y pajarita, con las manos cruzadas sobre el respaldo de una silla roja."
+    },
+    {
+      "archivo": "anguissola_GG_285.jpg",
+      "obra": "/15502/GG_285",
+      "pintora": "A01009",
+      "fuente": "Wikimedia Commons",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Sofonisba_Anguissola_-_Autoritratto_(1554).jpg",
+      "archivo_commons": "File:Sofonisba Anguissola - Autoritratto (1554).jpg",
+      "licencia": "Dominio público (Wikimedia Commons)",
+      "alt": "Autorretrato de una mujer joven de pelo recogido, con vestido oscuro y cuello de encaje blanco, que sostiene un libro pequeño abierto con una inscripción."
+    },
+    {
+      "archivo": "caffi_GG_1836.jpg",
+      "obra": "/15502/GG_1836",
+      "pintora": "A00542",
+      "fuente": "Wikimedia Commons",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Margherita_Caffi_-_Blumenst%C3%BCck_-_GG_1836_-_Kunsthistorisches_Museum.jpg",
+      "archivo_commons": "File:Margherita Caffi - Blumenstück - GG 1836 - Kunsthistorisches Museum.jpg",
+      "licencia": "Dominio público (Wikimedia Commons)",
+      "alt": "Flores de muchas clases y colores, entre ellas claveles, lirios y tulipanes, sobre un fondo muy oscuro."
+    },
+    {
+      "archivo": "wautier_GG_375.jpg",
+      "obra": "/15502/GG_375",
+      "pintora": "A00556",
+      "fuente": "Wikimedia Commons",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Michaelina_Woutier_-_Hl._Joachim_lesend_-_GG_375_-_Kunsthistorisches_Museum.jpg",
+      "archivo_commons": "File:Michaelina Woutier - Hl. Joachim lesend - GG 375 - Kunsthistorisches Museum.jpg",
+      "licencia": "Dominio público (Wikimedia Commons)",
+      "alt": "Un anciano de barba y pelo canosos, con un manto ocre, lee con atención un libro abierto."
+    },
+    {
+      "archivo": "van-oosterwijck_GG_5714.jpg",
+      "obra": "/15502/GG_5714",
+      "pintora": "A01769",
+      "fuente": "Wikimedia Commons",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Maria_van_Oosterwijck,_Kunsthistorisches_Museum_Wien,_Gem%C3%A4ldegalerie_-_Vanitas-Stilleben_-_GG_5714.jpg",
+      "archivo_commons": "File:Maria van Oosterwijck, Kunsthistorisches Museum Wien, Gemäldegalerie - Vanitas-Stilleben - GG 5714.jpg",
+      "licencia": "Dominio público (Wikimedia Commons)",
+      "alt": "Naturaleza muerta con un ramo de flores, una calavera, un globo, un reloj de arena, papeles y una mariposa sobre una mesa oscura."
+    },
+    {
+      "archivo": "marchioni_GG_7386.jpg",
+      "obra": "/15502/GG_7386",
+      "pintora": "A01390",
+      "fuente": "Wikimedia Commons",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Elisabetta_Marchioni_-_Blumenkorb_mit_Stieglitz_-_GG_7386_-_Kunsthistorisches_Museum.jpg",
+      "archivo_commons": "File:Elisabetta Marchioni - Blumenkorb mit Stieglitz - GG 7386 - Kunsthistorisches Museum.jpg",
+      "licencia": "Dominio público (Wikimedia Commons)",
+      "alt": "Canasta de flores rojas, blancas y anaranjadas, con tulipanes, claveles y rosas, sobre un fondo oscuro. Abajo a la derecha, un jilguero."
+    },
+    {
+      "archivo": "vicenzina_GG_2870.jpg",
+      "obra": "/15502/GG_2870",
+      "pintora": "AR001",
+      "fuente": "Wikimedia Commons",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Margherita_Caffi_-_Stilleben_mit_Blumen_und_Fr%C3%BCchten_-_GG_2870_-_Kunsthistorisches_Museum.jpg",
+      "archivo_commons": "File:Margherita Caffi - Stilleben mit Blumen und Früchten - GG 2870 - Kunsthistorisches Museum.jpg",
+      "licencia": "Dominio público (Wikimedia Commons)",
+      "alt": "Naturaleza muerta muy oscura con flores rojas, racimos de uvas y frutas entre hojas."
+    },
+    {
+      "archivo": "carriera_GG_1655.jpg",
+      "obra": "/15502/GG_1655",
+      "pintora": "A02002",
+      "fuente": "Wikimedia Commons",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Rosalba_Carriera_-_Prinz_Friedrich_August_II._(1696-1763)_-_GG_1655_-_Kunsthistorisches_Museum.jpg",
+      "archivo_commons": "File:Rosalba Carriera - Prinz Friedrich August II. (1696-1763) - GG 1655 - Kunsthistorisches Museum.jpg",
+      "licencia": "Dominio público (Wikimedia Commons)",
+      "alt": "Retrato de un joven con una gran peluca rubia de rizos y un manto rojo, sobre un fondo oscuro."
+    },
+    {
+      "archivo": "de-gasc_GG_2761.jpg",
+      "obra": "/15502/GG_2761",
+      "pintora": "A00624",
+      "fuente": "Wikimedia Commons",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Anna_Rosina_de_Gasc-Lisiewska_-_Herzog_Ferdinand_(1721-1792)_von_Braunschweig_-_Wolfenb%C3%BCttel,_Kniest%C3%BCck_-_GG_2761_-_Kunsthistorisches_Museum.jpg",
+      "archivo_commons": "File:Anna Rosina de Gasc-Lisiewska - Herzog Ferdinand (1721-1792) von Braunschweig - Wolfenbüttel, Kniestück - GG 2761 - Kunsthistorisches Museum.jpg",
+      "licencia": "Dominio público (Wikimedia Commons)",
+      "alt": "Retrato de un hombre mayor de peluca blanca, con casaca azul y una condecoración en forma de estrella, que apoya la mano en un sillón junto a una mesa con papeles."
+    },
+    {
+      "archivo": "vigee-le-brun_GG_2772.jpg",
+      "obra": "/15502/GG_2772",
+      "pintora": "A01078",
+      "fuente": "Wikimedia Commons",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Marie_Louise_Elisabeth_Vig%C3%A9e-Lebrun_-_Erzherzogin_Marie_Antoinette_(1755-1793),_K%C3%B6nigin_von_Frankreich_-_GG_2772_-_Kunsthistorisches_Museum.jpg",
+      "archivo_commons": "File:Marie Louise Elisabeth Vigée-Lebrun - Erzherzogin Marie Antoinette (1755-1793), Königin von Frankreich - GG 2772 - Kunsthistorisches Museum.jpg",
+      "licencia": "Dominio público (Wikimedia Commons)",
+      "alt": "Retrato de cuerpo entero de María Antonieta, con un amplio vestido de seda claro y plumas en el peinado, junto a una mesa con flores y un busto."
+    },
+    {
+      "archivo": "kilpack_SJA_0000_03015.jpg",
+      "obra": "/2048087/ProvidedCHO_Jersey_Heritage_SJA_0000_03015",
+      "pintora": "A00068",
+      "fuente": "Wikimedia Commons",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Sarah_Louisa_Kilpack_(1839-1909)_-_Girl_and_a_Dog_on_Rocks_at_Gouffre,_Guernsey_-_SJA-0000-03015_-_Jersey_Museum_and_Art_Gallery.jpg",
+      "archivo_commons": "File:Sarah Louisa Kilpack (1839-1909) - Girl and a Dog on Rocks at Gouffre, Guernsey - SJA-0000-03015 - Jersey Museum and Art Gallery.jpg",
+      "licencia": "Dominio público (Wikimedia Commons)",
+      "alt": "Una niña con falda roja camina con un perro por unas rocas junto al mar embravecido. Más arriba, dos figuras sentadas en las rocas."
+    },
+    {
+      "archivo": "loir_marquesa_du_chatelet.jpg",
+      "obra": null,
+      "pintora": "A01770",
+      "fuente": "Wikimedia Commons",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Marianne_LOIR,_%22Portrait_de_Gabrielle_Emilie_Le_Tonnelier_de_Breteuil,_Marquise_du_Ch%C3%A2telet.JPG",
+      "archivo_commons": "File:Marianne LOIR, \"Portrait de Gabrielle Emilie Le Tonnelier de Breteuil, Marquise du Châtelet.JPG",
+      "licencia": "Dominio público (Wikimedia Commons)",
+      "alt": "Retrato de una mujer con vestido de terciopelo azul y encajes, sentada en un sillón, con una flor en la mano. A la derecha, una esfera armilar.",
+      "titulo": "Retrato de la marquesa du Châtelet",
+      "fecha_texto": "hacia 1748",
+      "museo": "Museo de Bellas Artes de Burdeos"
+    }
+  ]
+}

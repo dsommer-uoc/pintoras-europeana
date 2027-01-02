@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pintoras en el patrimonio europeo digitalizado, 1400-1874</title>
+  <meta name="description" content="Recorrido visual por las 26 pintoras que encontré entre los 2.002 autores de pinturas de 1400 a 1874 publicadas en Europeana.">
+  <!-- Versión de la publicación: ?v=9 en todos los enlaces a CSS y JS (y datos.js la usa para los JSON).
+       Al publicar un cambio se sube en todos a la vez, así el navegador no usa copias viejas -->
+  <link rel="stylesheet" href="css/estilos.css?v=9">
+</head>
+<body>
+  <!-- Título de toda la página. Lo oculto a la vista, pero lo leen los lectores de pantalla -->
+  <h1 class="solo-lectores">Pintoras en el patrimonio europeo digitalizado, 1400-1874</h1>
+
+  <!-- Aviso para ventanas de menos de 1280 px. El JavaScript decide cuándo se muestra -->
+  <div class="aviso-ancho" id="aviso-ancho" role="status" hidden>
+    <p>Esta visualización está pensada para una pantalla de computadora, con una ventana de al menos 1280 px de ancho. Ahora mide <span id="ancho-actual"></span> px.</p>
+    <button type="button" id="cerrar-aviso">Entendido</button>
+  </div>
+
+  <!-- Fondo de fuera de la escena: cuando la ventana tiene otra proporción, continúa el fondo de la escena actual
+       a los costados (o arriba y abajo). Lo maneja js/recorrido.js -->
+  <div class="fondo-ventana" id="fondo-ventana" aria-hidden="true"></div>
+
+  <!-- El escenario es la ventana fija de 1280 x 800. Dentro, la pista lleva las diez escenas en fila -->
+  <main class="escenario" id="escenario">
+    <div class="pista" id="pista">
+      <!-- Escena 1: portada. Las cifras con data-cifra se rellenan desde data/resumen.json -->
+      <section class="escena escena-portada" id="escena-1" data-nombre="Portada" aria-labelledby="titulo-1">
+        <div class="portada-texto">
+          <!-- Repite el título de la página (h1), así que lo oculto a los lectores de pantalla -->
+          <p class="antetitulo" aria-hidden="true">Pintoras en el patrimonio europeo digitalizado, 1400-1874</p>
+          <div class="portada-centro">
+            <h2 class="titulo-grande" id="titulo-1">¿Por qué no hubo grandes mujeres artistas?</h2>
+            <p class="entrada">La historiadora del arte Linda Nochlin se hizo esta pregunta en 1971, así que fui a buscar la respuesta en Europeana, donde los museos europeos comparten sus colecciones digitalizadas. Entre los <span data-cifra="autores">2.002</span> autores de pinturas que reuní, de 1400 a 1874, pude encontrar solo a <span data-cifra="pintoras">26</span> mujeres.</p>
+            <div class="botones">
+              <button type="button" class="boton boton-principal" data-ir-a="2">Empezar el recorrido</button>
+              <button type="button" class="boton boton-secundario" data-ir-a="6">Ir directo a las <span data-cifra="pintoras">26</span></button>
+            </div>
+          </div>
+        </div>
+        <!-- El cuadro va con su proporción (2:3) y sin recortar, para que se vea la firma de arriba a la derecha -->
+        <figure class="portada-cuadro">
+          <div class="marco">
+            <div class="marco-interior">
+              <img src="img/hemessen_SK_A_4256.jpg" width="640" height="962"
+                   alt="Retrato de medio cuerpo de una mujer joven con cofia blanca y vestido negro de mangas abullonadas, con las manos juntas, sobre un fondo verde oliva. Arriba a la derecha se lee la inscripción «Catherina de Hemessen pinxit 1548».">
+            </div>
+          </div>
+          <!-- La cartela la completa js/portada.js con data/pintoras.json y el título en español de js/titulos.js -->
+          <figcaption class="cartela" id="cartela-portada"><strong>Catarina van Hemessen</strong>, 1548<br>Retrato de una mujer, probablemente un autorretrato. Rijksmuseum</figcaption>
+        </figure>
+      </section>
+      <!-- Escena 2: por qué 1400-1874.
+           Un cuadro por siglo sobre una línea de tiempo a escala: 1136 px para 474 años, unos 2,4 px por año.
+           1400 cae en x = 72 y 1874 en x = 1208; los cambios de siglo, en 311,7 (1500), 551,3 (1600), 791,0 (1700)
+           y 1030,7 (1800). Cada cuadro va centrado en la mitad de su siglo (el del XIX, en 1837) -->
+      <section class="escena escena-ilustrada" id="escena-2" data-nombre="Por qué 1400-1874" aria-labelledby="titulo-2">
+        <!-- Suelo oscuro y eje con una marca y su año en cada cambio de siglo -->
+        <svg class="ilustracion" viewBox="0 0 1280 800" aria-hidden="true">
+          <rect x="0" y="548" width="1280" height="252" fill="#0D2422"/>
+          <path class="eje" d="M72 548H1208"/>
+          <path class="marcas-eje" d="M73 541V555M311.7 541V555M551.3 541V555M791 541V555M1030.7 541V555M1207 541V555"/>
+          <text class="anio-eje" x="72" y="580">1400</text>
+          <text class="anio-eje" x="311.7" y="580" text-anchor="middle">1500</text>
+          <text class="anio-eje" x="551.3" y="580" text-anchor="middle">1600</text>
+          <text class="anio-eje" x="791" y="580" text-anchor="middle">1700</text>
+          <text class="anio-eje" x="1030.7" y="580" text-anchor="middle">1800</text>
+          <text class="anio-eje" x="1208" y="580" text-anchor="end">1874</text>
+        </svg>
+        <div class="cabecera">
+          <h2 id="titulo-2">Por qué entre 1400 y 1874</h2>
+          <p class="entrada-escena">Durante casi cinco siglos, las posibilidades de que una mujer pudiera formarse como pintora eran escasas. Recién a fines del XIX las trabas empezaron a levantarse.</p>
+        </div>
+        <!-- Un cuadro por siglo. El nombre y el año los completa js/periodo.js desde data/pintoras.json (el año es el de esa obra) -->
+        <ol class="cuadros-siglo">
+          <li>
+            <h3>Siglo XV</h3>
+            <figure class="cuadro-siglo">
+              <div class="marco-pequeno"><div class="marco-pequeno-interior"><div class="hueco-vacio"></div></div></div>
+              <figcaption><strong class="nombre-pintora">Ninguna pintora</strong> <span class="anio-obra">en la selección de Europeana</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <h3>Siglo XVI</h3>
+            <figure class="cuadro-siglo" data-obra="/90402/SK_A_4256">
+              <div class="marco-pequeno"><div class="marco-pequeno-interior">
+                <img src="img/hemessen_SK_A_4256_recorte.jpg" width="396" height="528"
+                     alt="Detalle de un retrato: el rostro de una mujer joven con cofia blanca y el torso con vestido negro, sobre un fondo verde oliva.">
+              </div></div>
+              <figcaption><strong class="nombre-pintora">Catarina van Hemessen</strong> <span class="anio-obra">1548</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <h3>Siglo XVII</h3>
+            <figure class="cuadro-siglo" data-obra="/90402/SK_A_2326">
+              <div class="marco-pequeno"><div class="marco-pequeno-interior">
+                <img src="img/leyster_SK_A_2326.jpg" width="396" height="528"
+                     alt="Un joven con un gran sombrero de plumas negro canta mirando hacia arriba mientras toca el laúd, iluminado de lado sobre un fondo gris.">
+              </div></div>
+              <figcaption><strong class="nombre-pintora">Judith Leyster</strong> <span class="anio-obra">1629</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <h3>Siglo XVIII</h3>
+            <figure class="cuadro-siglo" data-obra="/90402/SK_A_2338">
+              <div class="marco-pequeno"><div class="marco-pequeno-interior">
+                <img src="img/ruysch_SK_A_2338.jpg" width="396" height="528"
+                     alt="Ramo de flores en un jarrón de vidrio sobre una mesa de mármol, con rosas, amapolas, un iris y claveles sobre un fondo oscuro, y una rosa caída delante.">
+              </div></div>
+              <figcaption><strong class="nombre-pintora">Rachel Ruysch</strong> <span class="anio-obra">1716</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <h3>Siglo XIX</h3>
+            <figure class="cuadro-siglo" data-obra="/90402/SK_C_163">
+              <div class="marco-pequeno"><div class="marco-pequeno-interior">
+                <img src="img/ronner-knip_SK_C_163.jpg" width="396" height="528"
+                     alt="Una gata naranja con sus gatitos, uno blanco y otros grises y negros, sobre un cojín rojo en el hueco de una puerta de madera rodeada de hiedra.">
+              </div></div>
+              <figcaption><strong class="nombre-pintora">Henriëtte Ronner-Knip</strong> <span class="anio-obra">1844</span></figcaption>
+            </figure>
+          </li>
+        </ol>
+        <p class="nota nota-1400">Empieza en el Renacimiento, cuando aparecen algunas pintoras. De la Edad Media se conocen pocas.</p>
+        <p class="nota nota-1874">Termina con la primera exposición impresionista, que abrió la puerta al arte moderno.</p>
+      </section>
+
+      <!-- Escena 3: lo que tenían en contra. La puerta entreabierta se responde en las escenas 8 y 10 -->
+      <section class="escena escena-ilustrada" id="escena-3" data-nombre="Lo que tenían en contra" aria-labelledby="titulo-3">
+        <svg class="ilustracion" viewBox="0 0 1280 800" role="img" aria-label="Tres puertas cerradas y una entreabierta, por la que entra luz amarilla.">
+          <!-- Cada puerta: marco oscuro, hoja de madera, cuatro paneles y pomo dorado -->
+          <g>
+            <rect x="72" y="258" width="236" height="322" fill="#0D2422"/>
+            <rect x="84" y="270" width="212" height="310" fill="#6B4A36"/>
+            <rect class="panel-puerta" x="104" y="290" width="76" height="110"/>
+            <rect class="panel-puerta" x="200" y="290" width="76" height="110"/>
+            <rect class="panel-puerta" x="104" y="420" width="76" height="140"/>
+            <rect class="panel-puerta" x="200" y="420" width="76" height="140"/>
+            <circle cx="280" cy="412" r="6" fill="#C79A3B"/>
+          </g>
+          <g>
+            <rect x="372" y="258" width="236" height="322" fill="#0D2422"/>
+            <rect x="384" y="270" width="212" height="310" fill="#6B4A36"/>
+            <rect class="panel-puerta" x="404" y="290" width="76" height="110"/>
+            <rect class="panel-puerta" x="500" y="290" width="76" height="110"/>
+            <rect class="panel-puerta" x="404" y="420" width="76" height="140"/>
+            <rect class="panel-puerta" x="500" y="420" width="76" height="140"/>
+            <circle cx="580" cy="412" r="6" fill="#C79A3B"/>
+          </g>
+          <g>
+            <rect x="672" y="258" width="236" height="322" fill="#0D2422"/>
+            <rect x="684" y="270" width="212" height="310" fill="#6B4A36"/>
+            <rect class="panel-puerta" x="704" y="290" width="76" height="110"/>
+            <rect class="panel-puerta" x="800" y="290" width="76" height="110"/>
+            <rect class="panel-puerta" x="704" y="420" width="76" height="140"/>
+            <rect class="panel-puerta" x="800" y="420" width="76" height="140"/>
+            <circle cx="880" cy="412" r="6" fill="#C79A3B"/>
+          </g>
+          <!-- Puerta entreabierta: detrás, luz amarilla, el color de las pintoras -->
+          <g>
+            <rect x="972" y="258" width="236" height="322" fill="#0D2422"/>
+            <rect x="984" y="270" width="212" height="310" fill="#FFC93C"/>
+            <path d="M984 270L1122 290V600L984 580Z" fill="#6B4A36"/>
+            <circle cx="1108" cy="430" r="6" fill="#C79A3B"/>
+            <path d="M1122 580H1196L1222 640H1092Z" fill="#FFC93C" opacity=".25"/>
+          </g>
+        </svg>
+        <div class="cabecera">
+          <h2 id="titulo-3">Con querer pintar no alcanzaba</h2>
+          <p class="entrada-escena">Para Nochlin el problema no era el talento sino las instituciones. Durante siglos, una mujer que quería ser pintora se encontraba con casi todas las puertas cerradas.</p>
+        </div>
+        <ul class="textos-puertas">
+          <li><h3>La academia</h3><p>Durante siglos estuvo cerrada para casi todas.</p></li>
+          <li><h3>El estudio del desnudo</h3><p>Todo pintor aprendía dibujando modelos desnudos, mientras que para ellas se consideraba inmoral.</p></li>
+          <li><h3>Los grandes géneros</h3><p>Muchas terminaban pintando retratos y bodegones, considerados géneros menores.</p></li>
+          <li><h3>¿Y esta?</h3><p>Algunas encontraron una forma de entrar...</p></li>
+        </ul>
+      </section>
+      <!-- Escena 4: el embudo horizontal con la lupa.
+           El contorno, los rótulos y los puntos los dibuja js/embudo.js con data/resumen.json. Los íconos y la lupa son
+           decorativos: todo el dibujo está oculto a los lectores de pantalla, que tienen la versión en texto de abajo -->
+      <section class="escena escena-ilustrada" id="escena-4" data-nombre="Embudo" aria-labelledby="titulo-4">
+        <svg class="ilustracion" id="embudo" viewBox="0 0 1280 800" aria-hidden="true">
+          <defs>
+            <!-- Colores de los siete tramos, de oscuro a claro; la punta (las 2.002 personas) en blanco -->
+            <linearGradient id="tramos-embudo" gradientUnits="userSpaceOnUse" x1="72" y1="0" x2="1046" y2="0">
+              <stop offset="0" stop-color="#234B46"/><stop offset="0.1543" stop-color="#234B46"/>
+              <stop offset="0.1543" stop-color="#2C5A54"/><stop offset="0.3289" stop-color="#2C5A54"/>
+              <stop offset="0.3289" stop-color="#3E766E"/><stop offset="0.4757" stop-color="#3E766E"/>
+              <stop offset="0.4757" stop-color="#5C978D"/><stop offset="0.6091" stop-color="#5C978D"/>
+              <stop offset="0.6091" stop-color="#78ADA2"/><stop offset="0.7426" stop-color="#78ADA2"/>
+              <stop offset="0.7426" stop-color="#8FBFB5"/><stop offset="0.8812" stop-color="#8FBFB5"/>
+              <stop offset="0.8812" stop-color="#F2F5F1"/><stop offset="1" stop-color="#F2F5F1"/>
+            </linearGradient>
+            <!-- Los íconos de la boca no se salen del contorno -->
+            <clipPath id="boca-embudo"><path id="contorno-recorte"/></clipPath>
+            <!-- Íconos de la boca del embudo, centrados en (0, 0). Se usan con <use> y toman el trazo de su clase -->
+            <g id="icono-imagen"><rect x="-17" y="-13" width="34" height="26"/><path d="M-17 8L-6-2L1 5L7-1L17 8"/><circle cx="8" cy="-6" r="2.5"/></g>
+            <g id="icono-jarron"><path d="M-6-18H6M-4-18V-10C-16-4-13 10-4 17H4C13 10 16-4 4-10V-18M-5-13C-17-15-17 0-11 1M5-13C17-15 17 0 11 1M-6 18H6"/></g>
+            <g id="icono-cuadro"><rect x="-15" y="-18" width="30" height="36"/><rect x="-10" y="-13" width="20" height="26"/></g>
+            <g id="icono-libro"><path d="M0-10C-5-14-12-14-17-12V11C-12 9-5 9 0 13C5 9 12 9 17 11V-12C12-14 5-14 0-10V13"/></g>
+            <g id="icono-busto"><circle cx="0" cy="-10" r="8"/><path d="M-4-3V3C-13 4-15 9-15 14H15C15 9 13 4 4 3V-3M-8 14V19H8V14"/></g>
+            <g id="icono-moneda"><circle r="14"/><circle r="10"/><path d="M0-5L4 0L0 5L-4 0Z"/></g>
+          </defs>
+
+          <!-- El embudo: lo dibuja js/embudo.js -->
+          <path id="contorno-embudo" fill="url(#tramos-embudo)"/>
+
+          <!-- Boca del embudo: de todo lo que hay en Europeana, solo los cuadros van en blanco -->
+          <g clip-path="url(#boca-embudo)">
+            <use href="#icono-imagen" class="icono-boca" transform="translate(102 335) scale(1.05)"/>
+            <use href="#icono-jarron" class="icono-boca" transform="translate(159 335) scale(1.05)"/>
+            <use href="#icono-cuadro" class="icono-boca cuadro" transform="translate(216 335) scale(1.05)"/>
+            <use href="#icono-libro" class="icono-boca" transform="translate(274 335) scale(1.05)"/>
+            <use href="#icono-busto" class="icono-boca" transform="translate(102 398) scale(1.05)"/>
+            <use href="#icono-moneda" class="icono-boca" transform="translate(159 398) scale(1.05)"/>
+            <use href="#icono-imagen" class="icono-boca" transform="translate(216 398) scale(1.05)"/>
+            <use href="#icono-cuadro" class="icono-boca cuadro" transform="translate(274 398) scale(1.05)"/>
+            <use href="#icono-jarron" class="icono-boca" transform="translate(331 398) scale(1.05)"/>
+            <use href="#icono-libro" class="icono-boca" transform="translate(102 462) scale(1.05)"/>
+            <use href="#icono-cuadro" class="icono-boca cuadro" transform="translate(159 462) scale(1.05)"/>
+            <use href="#icono-busto" class="icono-boca" transform="translate(216 462) scale(1.05)"/>
+            <use href="#icono-imagen" class="icono-boca" transform="translate(274 462) scale(1.05)"/>
+            <use href="#icono-libro" class="icono-boca" transform="translate(331 462) scale(1.05)"/>
+            <use href="#icono-moneda" class="icono-boca" transform="translate(102 525) scale(1.05)"/>
+            <use href="#icono-imagen" class="icono-boca" transform="translate(159 525) scale(1.05)"/>
+            <use href="#icono-jarron" class="icono-boca" transform="translate(216 525) scale(1.05)"/>
+            <use href="#icono-busto" class="icono-boca" transform="translate(274 525) scale(1.05)"/>
+          </g>
+
+          <!-- Cuadros cada vez más pequeños y menos, solo como dibujo: 8, 6, 5 y 4 -->
+          <use href="#icono-cuadro" class="icono-tramo-3" transform="translate(425 413) scale(0.62)"/>
+          <use href="#icono-cuadro" class="icono-tramo-3" transform="translate(455 413) scale(0.62)"/>
+          <use href="#icono-cuadro" class="icono-tramo-3" transform="translate(485 413) scale(0.62)"/>
+          <use href="#icono-cuadro" class="icono-tramo-3" transform="translate(515 413) scale(0.62)"/>
+          <use href="#icono-cuadro" class="icono-tramo-3" transform="translate(425 446) scale(0.62)"/>
+          <use href="#icono-cuadro" class="icono-tramo-3" transform="translate(455 446) scale(0.62)"/>
+          <use href="#icono-cuadro" class="icono-tramo-3" transform="translate(485 446) scale(0.62)"/>
+          <use href="#icono-cuadro" class="icono-tramo-3" transform="translate(515 446) scale(0.62)"/>
+          <use href="#icono-cuadro" class="icono-tramo-4" transform="translate(562 414) scale(0.6)"/>
+          <use href="#icono-cuadro" class="icono-tramo-4" transform="translate(590 414) scale(0.6)"/>
+          <use href="#icono-cuadro" class="icono-tramo-4" transform="translate(618 414) scale(0.6)"/>
+          <use href="#icono-cuadro" class="icono-tramo-4" transform="translate(576 446) scale(0.6)"/>
+          <use href="#icono-cuadro" class="icono-tramo-4" transform="translate(604 446) scale(0.6)"/>
+          <use href="#icono-cuadro" class="icono-tramo-4" transform="translate(632 446) scale(0.6)"/>
+          <use href="#icono-cuadro" class="icono-tramo-5" transform="translate(700 416) scale(0.55)"/>
+          <use href="#icono-cuadro" class="icono-tramo-5" transform="translate(730 416) scale(0.55)"/>
+          <use href="#icono-cuadro" class="icono-tramo-5" transform="translate(758 416) scale(0.55)"/>
+          <use href="#icono-cuadro" class="icono-tramo-5" transform="translate(715 444) scale(0.55)"/>
+          <use href="#icono-cuadro" class="icono-tramo-5" transform="translate(745 444) scale(0.55)"/>
+          <use href="#icono-cuadro" class="icono-tramo-5" transform="translate(832 417) scale(0.55)"/>
+          <use href="#icono-cuadro" class="icono-tramo-5" transform="translate(860 417) scale(0.55)"/>
+          <use href="#icono-cuadro" class="icono-tramo-5" transform="translate(846 443) scale(0.55)"/>
+          <use href="#icono-cuadro" class="icono-tramo-5" transform="translate(874 443) scale(0.55)"/>
+
+          <!-- Rótulos y líneas guía, y las pintoras en miniatura en la punta: los pone js/embudo.js -->
+          <g id="rotulos-embudo"></g>
+          <g id="pintoras-punta"></g>
+
+          <!-- Telón para la animación de entrada: tapa el embudo y se corre hacia la derecha (ver js/embudo.js) -->
+          <rect class="telon-embudo" x="60" y="190" width="1170" height="400"/>
+
+          <!-- La lupa: el haz de luz desde la punta, el mango y el cristal con las mismas pintoras ampliadas -->
+          <g id="lupa">
+            <path d="M1054 426L1118 374A60 60 0 0 0 1118 486L1054 434Z" fill="#F2F5F1" opacity=".12"/>
+            <path d="M1183.2 473.2L1206.2 496.2" stroke="#7A5A1C" stroke-width="13" stroke-linecap="round"/>
+            <path d="M1183.2 473.2L1204.2 494.2" stroke="#C79A3B" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="1140" cy="430" r="60" fill="#0D2422" stroke="#C79A3B" stroke-width="7"/>
+            <g id="pintoras-lupa"></g>
+          </g>
+        </svg>
+        <div class="cabecera">
+          <h2 id="titulo-4">De cuatro millones y medio de registros a <span data-cifra="pintoras">26</span> nombres</h2>
+          <p class="entrada-escena">La búsqueda se fue achicando paso a paso hasta encontrar a las pintoras del periodo.</p>
+        </div>
+        <!-- Versión en texto del embudo, para lectores de pantalla: los ocho pasos. La completa js/embudo.js -->
+        <ol class="solo-lectores" id="embudo-texto">
+          <li>4.540.983 registros de arte</li><li>4.244.724 en instituciones europeas</li><li>19.675 son pinturas</li>
+          <li>15.336 tienen fecha</li><li>9.834 son de 1400 a 1874</li><li>7.977 dicen quién las pintó</li>
+          <li>2.002 personas las pintaron</li><li>26 son pintoras</li>
+        </ol>
+        <!-- Las tres notas en un contenedor de 72 a 1208 px: el espacio entre ellas se reparte por igual -->
+        <div class="notas-embudo">
+          <div class="nota-embudo nota-partida"><h3>El punto de partida</h3><p>En Europeana hay cuadros, esculturas, fotografías, libros y muchos otros objetos.</p></div>
+          <div class="nota-embudo nota-pintura"><h3>¿Por qué solo pintura?</h3><p>De todas las artes, es la que se puede identificar con más seguridad en Europeana.</p></div>
+          <div class="nota-embudo nota-personas"><h3>De obras a personas</h3><p>Desde este punto se cuentan personas y no obras. Lo que importa es quién pintaba.</p></div>
+        </div>
+        <p class="nota-escala">El alto usa una escala logarítmica desde 1.000 para que se distingan todos los pasos. A escala real, las pinturas serían una línea casi invisible. La lupa amplía a las 26 pintoras.</p>
+      </section>
+
+      <!-- Escena 5: los autores. Un punto por autor; los dibuja js/autores.js con data/autores.json -->
+      <section class="escena escena-ilustrada" id="escena-5" data-nombre="Los autores" aria-labelledby="titulo-5">
+        <svg class="ilustracion" id="puntos-autores" viewBox="0 0 1280 800" role="img" data-vista="todos"
+             aria-label="2.002 puntos, uno por autor: 1.771 pintores, 205 de los que no se sabe si eran hombres o mujeres y 26 pintoras."></svg>
+        <!-- El título y el texto cambian con cada botón; aria-live los anuncia a los lectores de pantalla -->
+        <div class="cabecera" aria-live="polite">
+          <h2 id="titulo-5"><span data-cifra="autores">2.002</span> personas pintaron esas obras</h2>
+          <p class="entrada-escena" id="texto-autores">Cada punto es una persona. Todas ocupan el mismo lugar, hayan dejado una sola obra o más de cien.</p>
+        </div>
+        <div class="botones-vista" role="group" aria-label="Qué autores resaltar">
+          <button type="button" class="boton-vista" data-vista="todos" aria-pressed="true">Todos los autores</button>
+          <button type="button" class="boton-vista" data-vista="desconocidos" aria-pressed="false">¿Hombre o mujer?</button>
+          <button type="button" class="boton-vista" data-vista="pintoras" aria-pressed="false">Las pintoras</button>
+        </div>
+        <!-- El pie cambia con cada vista (vacío en la primera); lo completa js/autores.js -->
+        <p class="pie-autores" id="pie-autores" aria-live="polite"></p>
+      </section>
+      <!-- Escena 6: las 26, una por una.
+           js/pintoras.js completa el cuadro, la ficha y la línea con data/pintoras.json, y la sombra con data/autores.json.
+           data-siglo elige el color de la pared y del suelo (lo cambia js/pintoras.js con cada pintora) -->
+      <section class="escena escena-ilustrada" id="escena-6" data-nombre="Las 26" data-siglo="16" aria-labelledby="titulo-6">
+        <!-- Suelo, sombra, eje y la marca de la elegida. Es decorativo: los puntos de la línea son botones (abajo) -->
+        <svg class="ilustracion" id="linea-26" viewBox="0 0 1280 800" aria-hidden="true">
+          <rect class="suelo-26" x="0" y="664" width="1280" height="136"/>
+          <path class="sombra-autores" id="sombra-autores"/>
+          <path class="eje-26" d="M72 664H1208"/>
+          <g id="anios-26"></g>
+          <path class="marca-elegida" id="marca-elegida"/>
+          <text class="anio-elegida" id="anio-elegida" y="572"></text>
+        </svg>
+        <div class="cabecera">
+          <h2 id="titulo-6">Las <span data-cifra="pintoras">26</span>, una por una</h2>
+          <p class="entrada-escena">Cada punto es una pintora y los de fechas cercanas se apilan. La sombra muestra cuántos autores hay en cada época.</p>
+        </div>
+        <!-- Cuadro de la pintora elegida (img/imagenes.json) o, si no hay imagen, el aviso y el enlace a Europeana.
+             Debajo, el crédito de la imagen con el enlace a su página -->
+        <div class="marco-ficha"><div class="marco-ficha-interior" id="marco-ficha"></div></div>
+        <p class="credito-imagen" id="credito-imagen"></p>
+        <!-- Ficha de la pintora elegida. aria-live la anuncia a los lectores de pantalla cuando cambia -->
+        <div class="ficha-pintora" id="ficha-pintora" aria-live="polite"></div>
+        <div class="pasar-pintora">
+          <button type="button" class="boton-pasar" id="pintora-anterior"><span class="rotulo-pasar">Anterior</span> <strong></strong></button>
+          <button type="button" class="boton-pasar" id="pintora-siguiente"><span class="rotulo-pasar">Siguiente</span> <strong></strong></button>
+        </div>
+        <!-- Un botón por pintora sobre la línea, de la primera a la última. Los crea js/pintoras.js -->
+        <div class="puntos-26" id="puntos-26" role="group" aria-label="Las 26 pintoras, de la primera a la última"></div>
+      </section>
+      <!-- Escena 7: cuántas son. Una columna por siglo o por década:
+           cada una es el 100 % de los autores de género conocido y la franja amarilla de abajo, la parte de pintoras.
+           js/columnas.js las arma con data/hipotesis.json. data-vista dice qué vista se ve (siglo o decada) -->
+      <section class="escena escena-ilustrada" id="escena-7" data-nombre="Cuántas son" data-vista="siglo" aria-labelledby="titulo-7">
+        <!-- La entrada cambia con la vista; aria-live la anuncia a los lectores de pantalla -->
+        <div class="cabecera" aria-live="polite">
+          <h2 id="titulo-7">Son muy pocas en todos los siglos</h2>
+          <p class="entrada-escena" id="entrada-7">Su proporción crece con el tiempo, pero ni en el XIX llega al 3 %. La franja amarilla muestra cuántas son.</p>
+        </div>
+        <div class="botones-vista" role="group" aria-label="Cómo agrupar a los autores">
+          <button type="button" class="boton-vista" data-vista="siglo" aria-pressed="true">Por siglo</button>
+          <button type="button" class="boton-vista" data-vista="decada" aria-pressed="false">Por década</button>
+        </div>
+        <!-- Dos capas de columnas: por siglo (5) y por década (48). Cada columna se alcanza con el teclado y lleva sus cifras -->
+        <div class="columnas-7">
+          <div class="capa-decadas" id="capa-decadas" role="group" aria-label="Por década"></div>
+          <div class="capa-siglos" id="capa-siglos" role="group" aria-label="Por siglo"></div>
+        </div>
+        <!-- Cifras de la década elegida con el ratón o el teclado (las mismas que lee el lector de pantalla en la columna) -->
+        <p class="detalle-decada" id="detalle-decada" aria-hidden="true"></p>
+        <p class="nota-7" id="nota-7">Quedan afuera los <span data-cifra="desconocidos">205</span> autores de los que no se sabe si eran hombres o mujeres. Las obras son las seleccionadas en Europeana.</p>
+        <!-- Versión en texto: las mismas cifras en dos tablas. La completa js/columnas.js -->
+        <div class="solo-lectores" id="tablas-7"></div>
+      </section>
+      <!-- Escena 8: la familia.
+           js/familia.js arma las dos vistas con data/pintoras.json, img/imagenes.json y data/hipotesis.json.
+           data-vista dice qué vista se ve (hilos o comparar) -->
+      <section class="escena escena-ilustrada" id="escena-8" data-nombre="La familia" data-vista="hilos" aria-labelledby="titulo-8">
+        <!-- La entrada cambia con la vista; aria-live la anuncia a los lectores de pantalla -->
+        <div class="cabecera" aria-live="polite">
+          <h2 id="titulo-8">Casi todas tenían un artista en la familia</h2>
+          <p class="entrada-escena" id="entrada-8">De las 26 pintoras, 22 tenían un padre, un hermano, un marido u otro familiar con oficio artístico. Por las pocas libertades que tenían las mujeres de la época, es posible que esa haya sido la puerta de entrada para la mayoría.</p>
+        </div>
+        <div class="botones-vista" role="group" aria-label="Qué mostrar">
+          <button type="button" class="boton-vista" data-vista="hilos" aria-pressed="true">Las 26</button>
+          <button type="button" class="boton-vista" data-vista="comparar" aria-pressed="false">Comparar</button>
+        </div>
+        <!-- Vista "Las 26": los cuadros arriba, un círculo por familiar abajo y un hilo por cada relación.
+             El dibujo es decorativo: los cuadros y los círculos son botones con su nombre -->
+        <div class="vista-8" id="vista-hilos">
+          <svg class="ilustracion" id="hilos-8" viewBox="0 0 1280 800" aria-hidden="true">
+            <g id="capa-hilos-8"></g>
+            <g id="capa-circulos-8"></g>
+          </svg>
+          <p class="nombre-elegida" id="nombre-elegida" aria-hidden="true"></p>
+          <div class="cuadros-8" id="cuadros-8" role="group" aria-label="Las 26 pintoras, en orden cronológico"></div>
+          <div class="familiares-8" id="familiares-8" role="group" aria-label="Familiares artistas"></div>
+          <!-- La cantidad de casos con más de un familiar la pone js/familia.js desde data/hipotesis.json -->
+          <p class="nota-8">Cada hilo une a una pintora con un familiar artista. En 16 casos hay más de uno. De las cuatro que quedan sueltas no consta ninguno o no hay datos.</p>
+        </div>
+        <!-- Vista "Comparar": pintoras con un familiar artista según la revisión a mano y pintores según Wikidata.
+             Las cifras las pone js/familia.js -->
+        <div class="vista-8" id="vista-comparar" hidden>
+          <!-- Dos barras horizontales al 100 %: arriba de cada una, el porcentaje y la cantidad.
+               La parte de color está a escala y hecha de cuadros, uno por persona con un familiar artista; el resto de la
+               barra, liso, dice cuántos no tienen un familiar artista conocido. Las cifras y los cuadros los pone js/familia.js -->
+          <p class="cabeza-barra cabeza-pintoras" id="cabeza-pintoras"><span class="porcentaje-barra"></span> <span class="cuantos-barra"></span></p>
+          <div class="barra-8 barra-pintoras" id="barra-pintoras"><div class="relleno-barra" id="relleno-pintoras"></div><p class="resto-barra"></p></div>
+          <p class="cabeza-barra cabeza-pintores" id="cabeza-pintores"><span class="porcentaje-barra"></span> <span class="cuantos-barra"></span></p>
+          <div class="barra-8 barra-pintores" id="barra-pintores"><svg class="relleno-barra" id="relleno-pintores"></svg><p class="resto-barra"></p></div>
+          <!-- Nombre de la pintora elegida, dentro de su barra -->
+          <p class="nombre-cuadro" id="nombre-cuadro" aria-hidden="true"></p>
+          <p class="nota-8 nota-comparar" id="nota-comparar">Cada cuadro es una persona. Los datos de familia salen de Wikidata. Los de las pintoras se completaron a mano, así que la diferencia real podría ser menor.</p>
+        </div>
+        <!-- Versión en texto de las dos vistas. La completa js/familia.js -->
+        <div class="solo-lectores" id="texto-8"></div>
+      </section>
+      <!-- Escena 9: las hermanas. Siete familias: las pintoras de la
+           selección con su cuadro y las hermanas que no aparecen en marcos vacíos. Los nombres están en
+           js/nombres_hermanas.js y js/hermanas.js arma las familias con data/pintoras.json e img/imagenes.json -->
+      <section class="escena escena-ilustrada" id="escena-9" data-nombre="Las hermanas" aria-labelledby="titulo-9">
+        <div class="cabecera">
+          <h2 id="titulo-9">Las hermanas que faltan</h2>
+          <!-- Cuántas pintoras tienen una hermana artista (hipotesis.json) y cuántas hermanas no aparecen las pone js/hermanas.js -->
+          <p class="entrada-escena"><span id="con-hermanas-9">Ocho</span> de las <span data-cifra="pintoras">26</span> tenían hermanas artistas. La mayoría de ellas también pintaba y otras se dedicaban al bordado o a la escultura. Los marcos vacíos son de las <span id="vacias-9">13</span> que no aparecen en esta selección.</p>
+        </div>
+        <!-- Una familia por grupo, con su título y sus cuadros. Los crea js/hermanas.js -->
+        <div class="familias-9" id="familias-9"></div>
+        <p class="lado-9"><strong>Margherita Caffi</strong> y <strong>Francesca Vicenzina</strong> son las únicas hermanas que aparecen juntas. Las dos nacieron Volò. Margherita usaba el apellido de su marido y a Francesca se la conocía por el apodo de su familia.</p>
+      </section>
+      <!-- Escena 10: cierre. La puerta de la escena 3, abierta del todo,
+           con un punto amarillo por pintora que sale de ella. Cada punto es un botón: muestra el nombre y abre su ficha.
+           js/cierre.js dibuja los puntos (data/pintoras.json), pone las cifras (data/hipotesis.json) y anima la entrada -->
+      <section class="escena escena-cierre" id="escena-10" data-nombre="Cierre" aria-labelledby="titulo-10">
+        <!-- Dibujo decorativo, recortado en 800 px para no pasar al panel de la derecha -->
+        <svg class="ilustracion puerta-cierre" viewBox="0 0 1280 800" aria-hidden="true">
+          <rect class="vano-cierre" x="110" y="362" width="236" height="322"/>
+          <rect class="luz-cierre" x="122" y="374" width="212" height="310"/>
+          <path class="suelo-luz-cierre" id="suelo-luz-cierre" d="M122 684H334L450 720H102Z"/>
+          <!-- La hoja se dibuja cerrada y el CSS la abre (gira sobre las bisagras, en x = 122) -->
+          <path class="hoja-cierre" id="hoja-cierre" d="M122 374H334V684H122Z"/>
+          <circle class="pomo-cierre" id="pomo-cierre" cx="70" cy="550" r="5"/>
+          <g id="puntos-cierre"></g>
+        </svg>
+        <div class="cierre-principal">
+          <h2 class="titulo-cierre" id="titulo-10">Entonces, ¿por qué no hubo grandes mujeres artistas?</h2>
+          <!-- Las cifras del segundo párrafo las pone js/cierre.js desde data/hipotesis.json (revisión manual) -->
+          <div class="entrada-cierre">
+            <p>Las hubo, pero pocas tuvieron la oportunidad de destacar. Las academias estaban cerradas para casi todas y generalmente se esperaba que dejaran su carrera al casarse.</p>
+            <p>De las <span data-cifra="pintoras">26</span> pintoras de este recorrido, <span id="con-familia-10">22</span> tenían un artista en la familia. Son el <span id="porcentaje-familia-10">85</span> %. Donde las instituciones cerraban la puerta, la familia pudo abrirla.</p>
+          </div>
+        </div>
+        <!-- A la derecha de la puerta, el botón para volver a la escena 6 -->
+        <button type="button" class="boton boton-secundario volver-26" data-ir-a="6">Volver a ver a las <span data-cifra="pintoras">26</span></button>
+        <!-- Nombre de la pintora elegida, encima de los puntos, y un botón sobre cada punto. Los crea js/cierre.js -->
+        <p class="nombre-punto-10" id="nombre-punto-10" aria-hidden="true"></p>
+        <div class="puntos-10" id="puntos-10" role="group" aria-label="Las 26 pintoras, de la primera a la última"></div>
+        <aside class="cierre-limites" aria-labelledby="titulo-limites">
+          <h3 id="titulo-limites">Limitaciones</h3>
+          <p>Europeana reúne lo que cada museo decide digitalizar y publicar. No es todo el arte europeo, y el Rijksmuseum y el Kunsthistorisches de Viena pesan mucho más que el resto.</p>
+          <p>Estas <span data-cifra="pintoras">26</span> no son todas las mujeres que pintaron en esos siglos. Quedan afuera las colecciones privadas y las obras sin digitalizar.</p>
+          <p>Entre los <span data-cifra="desconocidos">205</span> autores sin género biológico registrado podría haber más pintoras.</p>
+          <p>Al ser tan pocas, un solo caso puede cambiar los porcentajes.</p>
+          <p class="fuentes"><a href="https://github.com/dsommer-uoc/pintoras-europeana" target="_blank" rel="noopener">Fuentes, datos y código<span class="solo-lectores"> (se abre en otra pestaña)</span></a></p>
+        </aside>
+      </section>
+    </div>
+
+    <!-- Navegación: flechas a los lados e indicador de la escena actual -->
+    <nav class="navegacion" aria-label="Navegación entre escenas">
+      <button type="button" class="flecha flecha-anterior" id="anterior" aria-label="Escena anterior">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
+      </button>
+      <div class="indicador">
+        <div class="marcas" id="marcas" role="group" aria-label="Ir a una escena"></div>
+        <p class="contador" id="contador"></p>
+      </div>
+      <button type="button" class="flecha flecha-siguiente" id="siguiente" aria-label="Escena siguiente">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+    </nav>
+  </main>
+
+  <!-- Región que anuncia el cambio de escena a los lectores de pantalla -->
+  <p class="solo-lectores" id="anuncio" aria-live="polite"></p>
+
+  <!-- Primero D3 y los datos, después la navegación y al final el código de cada escena -->
+  <script src="lib/d3.min.js?v=9"></script>
+  <script src="js/datos.js?v=9"></script>
+  <script src="js/titulos.js?v=9"></script>
+  <script src="js/recorrido.js?v=9"></script>
+  <script src="js/portada.js?v=9"></script>
+  <script src="js/periodo.js?v=9"></script>
+  <script src="js/embudo.js?v=9"></script>
+  <script src="js/autores.js?v=9"></script>
+  <script src="js/pintoras.js?v=9"></script>
+  <script src="js/columnas.js?v=9"></script>
+  <script src="js/familia.js?v=9"></script>
+  <script src="js/nombres_hermanas.js?v=9"></script>
+  <script src="js/hermanas.js?v=9"></script>
+  <script src="js/cierre.js?v=9"></script>
+</body>
+</html>
